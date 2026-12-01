@@ -1,23 +1,18 @@
 # currency: perf environment (namespace tripforge-shopping).
 image:
   repository: __ECR_REGISTRY__/tripforge/currency
-  tag: 0.1.0-0000000
-
+  tag: 0.1.0-35ac296
 replicas: 2
-
 resources:
   requests:
     cpu: 250m
     memory: 512Mi
   limits:
     memory: 768Mi
-
 pdb:
   enabled: true
   minAvailable: 1
-
 env:
   REDIS_HOST: __ELASTICACHE_ENDPOINT__
-
 secrets:
-  - { env: REDIS_PASSWORD, key: tripforge/perf/currency/redis, property: password }
+  - {env: REDIS_PASSWORD, key: tripforge/perf/currency/redis, property: password}
