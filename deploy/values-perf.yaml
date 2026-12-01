@@ -1,7 +1,7 @@
 # currency: perf environment (namespace tripforge-shopping).
 image:
   repository: __ECR_REGISTRY__/tripforge/currency
-  tag: 0.1.0-35ac296
+  tag: 0.1.0-1fcc53a
 replicas: 2
 resources:
   requests:
