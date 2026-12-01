@@ -1,0 +1,21 @@
+# currency: common values for the tripforge-service chart.
+service:
+  name: currency
+  team: shopping
+  port: 8080
+
+chart:
+  version: 0.1.0
+
+env:
+  REDIS_PORT: "6379"
+
+# Spring configuration (mounted as /config/application.yaml, on top of the jar's application.yaml).
+config:
+  spring:
+    data:
+      redis:
+        ssl:
+          enabled: true       # ElastiCache in-transit encryption
+  currency:
+    refresh-interval: PT10M
